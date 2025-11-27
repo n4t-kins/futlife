@@ -1,0 +1,27 @@
+html {
+	background-color: #BAC7B5 ;
+}
+
+header	h1{
+	color: #5B874A;
+}
+
+section h1 {
+	color: #5B874A ;
+}
+
+header p{
+	font-family: "Roboto", sans-serif;
+	font-weight: 600;
+}
+
+#vocesabia	p {
+	font-family: "Roboto", sans-serif;
+}
+
+#dicas p{
+	font-family: "Roboto", sans-serif;
+}
+#regras p{
+	font-family: "Roboto", sans-serif;
+}
